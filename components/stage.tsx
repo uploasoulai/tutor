@@ -52,6 +52,7 @@ export function Stage({
     mode,
     getCurrentScene,
     scenes,
+    stage,
     currentSceneId,
     setCurrentSceneId,
     generatingOutlines,
@@ -987,6 +988,7 @@ export function Stage({
           suppressHydrationWarning
         >
           <VirtualClassroomShell
+            nativeLayout={stage?.nativeLayout}
             speaking={
               Boolean(speakingAgentId) && (engineMode === 'playing' || engineMode === 'live')
             }

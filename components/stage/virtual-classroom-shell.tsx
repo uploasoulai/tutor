@@ -10,14 +10,17 @@ export function VirtualClassroomShell({
   children,
   speaking,
   presenting,
+  nativeLayout,
 }: {
   children: ReactNode;
   speaking: boolean;
   presenting: boolean;
+  nativeLayout?: boolean;
 }) {
   const { locale } = useI18n();
   const zh = locale.startsWith('zh');
   const [room, setRoom] = useState(true);
+  if (nativeLayout) return children;
   const active = room && !presenting;
   return (
     <div className="ct-room" data-room={active} data-speaking={speaking && active}>

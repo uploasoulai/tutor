@@ -28,6 +28,7 @@ export interface Stage {
   createdAt: number;
   updatedAt: number;
   // Stage metadata
+  nativeLayout?: boolean;
   languageDirective?: string;
   style?: string;
   // Whiteboard data
