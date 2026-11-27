@@ -490,27 +490,32 @@ export class PlaybackEngine {
           }, readingMs);
         };
 
+        const sceneIndex = this.sceneIndex;
+        const actionIndex = this.actionIndex;
+        const recoverSpeech = () => {
+          if (this.sceneIndex !== sceneIndex || this.actionIndex !== actionIndex) return;
+          if (this.mode !== 'playing' && this.mode !== 'paused') return;
+          const settings = useSettingsStore.getState();
+          // Shared lessons may have been prepared on a machine with a different speech provider.
+          // When the recorded clip is unavailable, use the device voice if speech is enabled.
+          if (settings.ttsEnabled && typeof window !== 'undefined' && window.speechSynthesis) {
+            if (this.mode === 'paused') {
+              this.browserTTSPausedChunks = this.splitIntoChunks(speechAction.text);
+              return;
+            }
+            this.playBrowserTTS(speechAction);
+          } else {
+            scheduleReadingTimer();
+          }
+        };
         this.audioPlayer
           .play(speechAction.audioId || '', speechAction.audioUrl)
           .then((audioStarted) => {
-            if (!audioStarted) {
-              // No pre-generated audio — try browser-native TTS if selected
-              const settings = useSettingsStore.getState();
-              if (
-                settings.ttsEnabled &&
-                settings.ttsProviderId === 'browser-native-tts' &&
-                typeof window !== 'undefined' &&
-                window.speechSynthesis
-              ) {
-                this.playBrowserTTS(speechAction);
-              } else {
-                scheduleReadingTimer();
-              }
-            }
+            if (!audioStarted) recoverSpeech();
           })
           .catch((err) => {
-            log.error('TTS error:', err);
-            scheduleReadingTimer();
+            log.warn('Recorded classroom speech unavailable:', err);
+            recoverSpeech();
           });
         break;
       }

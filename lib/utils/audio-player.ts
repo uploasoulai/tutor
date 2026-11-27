@@ -28,11 +28,12 @@ export class AudioPlayer {
    * @returns true if audio started playing, false if no audio (TTS disabled or not generated)
    */
   public async play(audioId: string, audioUrl?: string): Promise<boolean> {
+    let attemptedAudio: HTMLAudioElement | null = null;
     try {
       // 1. Try audioUrl first (server-generated TTS)
       if (audioUrl) {
         this.stop();
-        this.audio = new Audio();
+        this.audio = attemptedAudio = new Audio();
         this.audio.src = audioUrl;
         if (this.muted) this.audio.volume = 0;
         else this.audio.volume = this.volume;
@@ -58,7 +59,7 @@ export class AudioPlayer {
       this.stop();
 
       // Create audio element
-      this.audio = new Audio();
+      this.audio = attemptedAudio = new Audio();
 
       // Set audio source
       const blobUrl = URL.createObjectURL(audioRecord.blob);
@@ -82,6 +83,7 @@ export class AudioPlayer {
       this.audio.playbackRate = this.playbackRate;
       return true;
     } catch (error) {
+      if (attemptedAudio && attemptedAudio === this.audio) this.stop();
       log.error('Failed to play audio:', error);
       throw error;
     }

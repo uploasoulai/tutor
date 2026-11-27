@@ -1,3 +1,4 @@
+import grade2MathDetective from '@/lib/curriculum/grade2-math-detective-v1.json';
 import { createHash } from 'node:crypto';
 import { gunzipSync, gzipSync } from 'node:zlib';
 import type { Scene, Stage } from '@/lib/types/stage';
@@ -180,9 +181,18 @@ export async function readCachedClassroomById(
   if (!usesPersistentClassroomStore()) return null;
   const library = await libraryCourse(classroomId);
   if (library.row) {
-    return canReadLibraryCourse(library.row, ownerId, allowReview) && library.row.storage_path
-      ? readArtifactAtPath(library.row.storage_path, library.row.artifact_sha256 ?? undefined)
-      : null;
+    if (!canReadLibraryCourse(library.row, ownerId, allowReview)) return null;
+    if (library.row.storage_path)
+      return readArtifactAtPath(library.row.storage_path, library.row.artifact_sha256 ?? undefined);
+    if (
+      classroomId === grade2MathDetective.id &&
+      library.row.kind === 'prepared' &&
+      library.row.checks.pass === true &&
+      (library.row.status === 'testing' || library.row.status === 'recommended') &&
+      isValidArtifact(grade2MathDetective)
+    )
+      return grade2MathDetective;
+    return null;
   }
   const { data, error } = await createSupabaseAdminClient()
     .from('curriculum_lesson_artifacts')

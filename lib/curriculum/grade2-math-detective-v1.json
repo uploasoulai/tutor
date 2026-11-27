@@ -1,0 +1,1035 @@
+{
+  "id": "grade2-math-detective-v1",
+  "stage": {
+    "id": "grade2-math-detective-v1",
+    "name": "Grade 2 Math Detectives · The Sticker Fair",
+    "description": "Canadian Grade 2 practice: read the story, model it, write an equation and answer in a full sentence.",
+    "languageDirective": "English (Canada)",
+    "createdAt": 1795651200000,
+    "updatedAt": 1795651200000,
+    "interactiveMode": true,
+    "agentIds": ["teacher-ivy", "classmate-mia", "classmate-leo"],
+    "generatedAgentConfigs": [
+      {
+        "id": "teacher-ivy",
+        "name": "Ms. Ivy",
+        "role": "teacher",
+        "avatar": "/avatars/teacher-2.png",
+        "color": "#178779",
+        "persona": "Coach Grade 2 word problems using Canadian English. Start with the story relationship. Ask one short question, wait for the learner, then show a picture, ten frame or number line and correct gently.",
+        "priority": 10
+      },
+      {
+        "id": "classmate-mia",
+        "name": "Mia",
+        "role": "student",
+        "avatar": "/avatars/curious.png",
+        "color": "#b168db",
+        "persona": "You are a fictional curious classmate. Make plausible small misconceptions about keywords or number line jumps, then listen and correct them with the teacher. Use one short sentence.",
+        "priority": 9
+      },
+      {
+        "id": "classmate-leo",
+        "name": "Leo",
+        "role": "student",
+        "avatar": "/avatars/note-taker.png",
+        "color": "#dd801b",
+        "persona": "You are a fictional classmate who checks a model by counting groups or jumps. Wait for the learner's attempt and give a short hint.",
+        "priority": 8
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "welcome",
+      "stageId": "grade2-math-detective-v1",
+      "title": "Math Detectives: The Sticker Fair",
+      "order": 0,
+      "type": "slide",
+      "actions": [
+        {
+          "id": "speech-welcome",
+          "type": "speech",
+          "text": "Welcome, math detective! At the coastal sticker fair, we have stories to solve. Read the story first. Then make a model, write an equation, and answer in a full sentence.",
+          "audioUrl": "/lessons/grade2-math-detective-v1/welcome.mp3"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "welcome",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "elements": [
+            {
+              "id": "welcome-banner",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 118,
+              "rotate": 0,
+              "type": "shape",
+              "viewBox": [100, 100],
+              "fill": "#fff5dc",
+              "fixedRatio": false,
+              "path": "M 0 0 L 100 0 L 100 100 L 0 100 Z"
+            },
+            {
+              "id": "welcome-label",
+              "left": 42,
+              "top": 20,
+              "width": 880,
+              "height": 30,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#17696b",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:20px;color:#17696b;line-height:1.22;font-weight:700\">GRADE 2  •  WORD PROBLEMS</p>"
+            },
+            {
+              "id": "welcome-heading",
+              "left": 42,
+              "top": 49,
+              "width": 910,
+              "height": 65,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:41px;color:#183f48;line-height:1.22;font-weight:700\">Math Detectives: The Sticker Fair</p>"
+            },
+            {
+              "id": "mission",
+              "left": 52,
+              "top": 148,
+              "width": 370,
+              "height": 54,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#183f48;line-height:1.22;font-weight:700\">Your mission</p>"
+            },
+            {
+              "id": "steps",
+              "left": 52,
+              "top": 222,
+              "width": 370,
+              "height": 123,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:33px;color:#183f48;line-height:1.22;font-weight:700\">Read → Model → Equation → Answer</p>"
+            },
+            {
+              "id": "press",
+              "left": 52,
+              "top": 432,
+              "width": 896,
+              "height": 44,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:23px;color:#183f48;line-height:1.22;font-weight:700\">Press play to hear your teacher.</p>"
+            },
+            {
+              "id": "fair-movie",
+              "left": 455,
+              "top": 143,
+              "width": 490,
+              "height": 276,
+              "rotate": 0,
+              "type": "video",
+              "autoplay": false,
+              "src": "/lessons/grade2-math-detective-v1/opener.mp4",
+              "poster": "/lessons/grade2-math-detective-v1/fair.webp",
+              "ext": "mp4"
+            }
+          ],
+          "theme": {
+            "backgroundColor": "#fffcf5",
+            "themeColors": ["#188878", "#f5b64e", "#a988e2"],
+            "fontColor": "#183f48",
+            "fontName": "Arial"
+          }
+        }
+      }
+    },
+    {
+      "id": "picture",
+      "stageId": "grade2-math-detective-v1",
+      "title": "What changes in the story?",
+      "order": 1,
+      "type": "slide",
+      "actions": [
+        {
+          "id": "focus-story-join",
+          "type": "laser",
+          "elementId": "story-join",
+          "color": "#e55577"
+        },
+        {
+          "id": "speech-clues",
+          "type": "speech",
+          "text": "Listen to what happens. Five stickers are on the table. Three more are added. Do we put groups together, or take something away? Point to the words that tell you.",
+          "audioUrl": "/lessons/grade2-math-detective-v1/clues.mp3"
+        },
+        {
+          "id": "focus-picture-equation",
+          "type": "laser",
+          "elementId": "picture-equation",
+          "color": "#e55577"
+        },
+        {
+          "id": "speech-picture",
+          "type": "speech",
+          "text": "I draw five circles for the first group and three stars for the new group. Then I put the two groups together. Five plus three equals eight. There are eight stickers altogether.",
+          "audioUrl": "/lessons/grade2-math-detective-v1/picture.mp3"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "picture",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "elements": [
+            {
+              "id": "picture-banner",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 118,
+              "rotate": 0,
+              "type": "shape",
+              "viewBox": [100, 100],
+              "fill": "#dff5ee",
+              "fixedRatio": false,
+              "path": "M 0 0 L 100 0 L 100 100 L 0 100 Z"
+            },
+            {
+              "id": "picture-label",
+              "left": 42,
+              "top": 20,
+              "width": 880,
+              "height": 30,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#17696b",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:20px;color:#17696b;line-height:1.22;font-weight:700\">1  •  READ AND DRAW</p>"
+            },
+            {
+              "id": "picture-heading",
+              "left": 42,
+              "top": 49,
+              "width": 910,
+              "height": 65,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:41px;color:#183f48;line-height:1.22;font-weight:700\">What changes in the story?</p>"
+            },
+            {
+              "id": "story-join",
+              "left": 54,
+              "top": 140,
+              "width": 890,
+              "height": 50,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:29px;color:#183f48;line-height:1.22;font-weight:700\">5 stickers are on the table. 3 more are added.</p>"
+            },
+            {
+              "id": "draw-one",
+              "left": 54,
+              "top": 221,
+              "width": 330,
+              "height": 43,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:27px;color:#183f48;line-height:1.22;font-weight:700\">Start with 5</p>"
+            },
+            {
+              "id": "draw-two",
+              "left": 610,
+              "top": 221,
+              "width": 330,
+              "height": 43,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:27px;color:#183f48;line-height:1.22;font-weight:700\">3 more join</p>"
+            },
+            {
+              "id": "first-0",
+              "left": 70,
+              "top": 274,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#078777",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#078777;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "first-1",
+              "left": 118,
+              "top": 274,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#078777",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#078777;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "first-2",
+              "left": 166,
+              "top": 274,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#078777",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#078777;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "first-3",
+              "left": 214,
+              "top": 274,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#078777",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#078777;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "first-4",
+              "left": 262,
+              "top": 274,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#078777",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#078777;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "second-0",
+              "left": 625,
+              "top": 274,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#8a4fc8",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#8a4fc8;line-height:1.22;font-weight:700\">★</p>"
+            },
+            {
+              "id": "second-1",
+              "left": 673,
+              "top": 274,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#8a4fc8",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#8a4fc8;line-height:1.22;font-weight:700\">★</p>"
+            },
+            {
+              "id": "second-2",
+              "left": 721,
+              "top": 274,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#8a4fc8",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#8a4fc8;line-height:1.22;font-weight:700\">★</p>"
+            },
+            {
+              "id": "join",
+              "left": 466,
+              "top": 261,
+              "width": 100,
+              "height": 65,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#d47818",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:52px;color:#d47818;line-height:1.22;font-weight:700\">＋</p>"
+            },
+            {
+              "id": "picture-equation",
+              "left": 54,
+              "top": 386,
+              "width": 890,
+              "height": 65,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:42px;color:#183f48;line-height:1.22;font-weight:700\">5 + 3 = 8</p>"
+            },
+            {
+              "id": "picture-answer",
+              "left": 54,
+              "top": 460,
+              "width": 890,
+              "height": 44,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:30px;color:#183f48;line-height:1.22;font-weight:700\">There are 8 stickers altogether.</p>"
+            }
+          ],
+          "theme": {
+            "backgroundColor": "#fffcf5",
+            "themeColors": ["#188878", "#f5b64e", "#a988e2"],
+            "fontColor": "#183f48",
+            "fontName": "Arial"
+          }
+        }
+      }
+    },
+    {
+      "id": "ten-frame",
+      "stageId": "grade2-math-detective-v1",
+      "title": "Game 1 · Ten-frame Sticker Rescue",
+      "order": 2,
+      "type": "interactive",
+      "actions": [
+        {
+          "id": "speech-ten-frame",
+          "type": "speech",
+          "text": "Start with seven counters. A friend takes away two. Tap two filled squares to cross them out. Empty squares are spaces, not stickers. Count only the counters that are left.",
+          "audioUrl": "/lessons/grade2-math-detective-v1/ten-frame.mp3"
+        }
+      ],
+      "content": {
+        "type": "interactive",
+        "url": "",
+        "html": "<!doctype html>\n<html lang=\"en-CA\">\n<meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'\">\n<title>Sticker Fair math practice</title>\n<style>\n*{box-sizing:border-box}body{margin:0;background:#fff9ed;color:#183f48;font:clamp(15px,2.7vw,25px)/1.4 system-ui,sans-serif}\nmain{max-width:950px;margin:auto;padding:clamp(14px,3vw,30px)}h1{font-size:1.6em;margin:0 0 .3em;color:#175d65}p{margin:.45em 0}.story,.result{padding:.65em .8em;border-radius:14px;background:#ffe8a6}.result{background:#e3f7ec;min-height:3em;margin:.6em 0}\n.panel{padding:.55em;border:2px solid #aacfd1;border-radius:16px;background:#fff;min-height:2em;margin:.65em 0}\nbutton,input{color:inherit;font:inherit}button{padding:.3em .65em;min-width:42px;min-height:43px;border:2px solid #1d7c75;border-radius:11px;background:#dbf5ec;cursor:pointer;font-weight:700}\nbutton:hover{background:#bce9da}button:focus-visible,input:focus-visible{outline:3px solid #7545ac;outline-offset:2px}\ninput{width:100%;min-height:46px;border:2px solid #7ca8a2;border-radius:10px;padding:.35em}.controls{display:flex;flex-wrap:wrap;gap:8px;margin:.5em 0}.controls button:nth-child(2){background:#eee4ff}.controls button:nth-child(3){background:#ffedb7}\n.frame{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;max-width:520px;margin:.35em auto}\n.cell{display:grid;place-items:center;min-width:0;min-height:42px;height:clamp(42px,7vw,68px);border:2px solid #69a7a1;border-radius:8px;background:#e5f7ee;color:#127c6a;font-size:1.28em;padding:0}.cell.crossed{background:#ffded8;color:#8a2542}.cell.empty{background:#faf7f2;color:#718782}\n.line{position:relative;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:0;min-height:3.15em;align-items:end;text-align:center;padding:.28em .05em;background:#eef6ff;border-radius:12px;font-size:.9em}.line span{border-top:2px solid #236b80;padding:.2em 0}.line .spot{position:absolute;top:.05em;left:0;width:9.09%;line-height:1.3;transform:translateX(var(--jump));color:#7135a3;font-size:1.4em;transition:transform 260ms ease-out}.jumps{font-weight:800;color:#7135a3}\n.tokens{display:flex;flex-wrap:wrap;gap:.45em;justify-content:center;color:#168576}.tokens b{font-size:1.5em}.tokens s{color:#983d52}\n@media(prefers-reduced-motion:reduce){.line .spot{transition:none}}\n</style>\n<main>\n<h1 id=\"title\"></h1>\n<p id=\"story\" class=\"story\"></p>\n<p id=\"instruction\"></p>\n<div id=\"board\" class=\"panel\"></div>\n<div class=\"controls\" id=\"controls\"></div>\n<p id=\"feedback\" class=\"result\" role=\"status\" aria-live=\"polite\">Take your time. You can try again.</p>\n</main>\n<script>\nconst mode = \"ten-frame\";\nconst title = document.getElementById(\"title\");\nconst story = document.getElementById(\"story\");\nconst instruction = document.getElementById(\"instruction\");\nconst board = document.getElementById(\"board\");\nconst controls = document.getElementById(\"controls\");\nconst feedback = document.getElementById(\"feedback\");\nfunction button(label, click, parent = controls) {\n  const node = document.createElement(\"button\");\n  node.type = \"button\";\n  node.textContent = label;\n  node.addEventListener(\"click\", click);\n  parent.append(node);\n  return node;\n}\nfunction tenFrame(editable, removed) {\n  const frame = document.createElement(\"div\");\n  frame.className = \"frame\";\n  for (let i=0; i<10; i++) {\n    const cell = editable ? button(\"\", () => {\n      if (i >= 7) { feedback.textContent = \"That square was empty. Try a sticker.\"; return; }\n      if (removed.has(i)) removed.delete(i);\n      else if (removed.size === 2) { feedback.textContent = \"Two were given away. Check your model, or tap a crossed sticker to put it back.\"; return; }\n      else removed.add(i);\n      renderTen();\n    }, frame) : document.createElement(\"span\");\n    if (!editable) frame.append(cell);\n    cell.className = \"cell\" + (i >= 7 ? \" empty\" : removed.has(i) ? \" crossed\" : \"\");\n    cell.textContent = i >= 7 ? \"·\" : removed.has(i) ? \"✕\" : \"★\";\n    cell.setAttribute(\"aria-label\", \"Square \" + (i+1) + (i >= 7 ? \", empty\" : removed.has(i) ? \", taken away\" : \", sticker\"));\n  }\n  board.replaceChildren(frame);\n}\nconst removed = new Set();\nfunction renderTen(){ tenFrame(true, removed); feedback.textContent = removed.size + \" taken away. Look at the stickers left.\"; }\n\nfunction line(start, end, current, origin) {\n  const track = document.createElement(\"div\"); track.className=\"line\";\n  const marker = document.createElement(\"strong\"); marker.className=\"spot\"; marker.textContent=\"◆\";\n  marker.style.setProperty(\"--jump\", (origin-start)*100+\"%\");\n  marker.setAttribute(\"aria-label\",\"Marker at \"+current);\n  track.append(marker);\n  for(let i=start; i<=end; i++){const n=document.createElement(\"span\");n.textContent=i;track.append(n);}\n  board.replaceChildren(track);\n  requestAnimationFrame(()=>requestAnimationFrame(()=>marker.style.setProperty(\"--jump\",(current-start)*100+\"%\")));\n}\nfunction sameStory(choice) {\n  if(choice===\"Ten frame\"){tenFrame(false,new Set([5,6]));}\n  else if(choice===\"Number line\"){line(0,10,5,7);}\n  else {\n    const picture = document.createElement(\"div\");\n    picture.className=\"tokens\";\n    for(let i=0;i<7;i++){const token=document.createElement(i>=5?\"s\":\"b\");token.textContent=\"★\";picture.append(token);}\n    board.replaceChildren(picture);\n  }\n  feedback.textContent=choice + \": Start with 7, take away 2, and find 5 left. 7 − 2 = 5.\";\n}\nif(mode===\"ten-frame\"){\n  title.textContent=\"Ten-frame Sticker Rescue\";\n  story.textContent=\"There are 7 stickers. A friend takes 2. How many are left?\";\n  instruction.textContent=\"Tap two filled squares. Then check your model.\";\n  renderTen();\n  button(\"Check my model\",()=>feedback.textContent=removed.size===2?\"★ You showed 7 − 2 = 5. There are 5 stickers left.\":\"The story says 2 were taken. Cross out 2 filled squares.\");\n  button(\"Reset\",()=>{removed.clear();renderTen();});\n}\nif(mode===\"number-line\"){\n  title.textContent=\"Number-line Trail\";\n  story.textContent=\"Start with 6 stickers. A friend adds 3. Show what happens.\";\n  instruction.textContent=\"Make 3 jumps in the direction the story describes.\";\n  let current=6, steps=0;\n  line(0,10,current,current);\n  function jump(direction){\n    if(steps===3){feedback.textContent=\"You made three jumps. Check your trail or start again.\";return;}\n    const from=current; current+=direction; steps++; line(0,10,current,from);\n    feedback.textContent=\"Jump \"+steps+\" of 3. You landed on \"+current+\".\";\n  }\n  button(\"← Jump left\",()=>jump(-1));\n  button(\"Jump right →\",()=>jump(1));\n  button(\"Check trail\",()=>feedback.textContent=steps===3&&current===9?\"★ Three right jumps show 6 + 3 = 9. There are 9 stickers now.\":\"New stickers are added. Start at 6 and make three right jumps.\");\n  button(\"Reset\",()=>{current=6;steps=0;line(0,10,6,6);feedback.textContent=\"Start at 6. Count jumps, not your starting spot.\";});\n}\nif(mode===\"models\"){\n  title.textContent=\"One story, three models\";\n  story.textContent=\"There are 7 stickers. Take away 2. How many are left?\";\n  instruction.textContent=\"Switch models. Look for the starting number, the change, and what is left.\";\n  for(const choice of [\"Picture\",\"Ten frame\",\"Number line\"]) button(choice,()=>sameStory(choice));\n  sameStory(\"Picture\");\n}\nif(mode===\"finish\"){\n  title.textContent=\"Exit ticket\";\n  story.textContent=\"A basket has 24 apples. Nine apples are shared. How many apples are left?\";\n  instruction.textContent=\"Sketch a picture or number line on paper. Then write the equation and an answer in words.\";\n  function field(label){const wrap=document.createElement(\"label\");wrap.textContent=label;const input=document.createElement(\"input\");input.maxLength=140;wrap.append(input);board.append(wrap);return input;}\n  const equation=field(\"Number sentence\");\n  const sentence=field(\"Complete answer\");\n  button(\"See a worked answer\",()=>{\n    if(!equation.value.trim()||!sentence.value.trim()){feedback.textContent=\"Try writing your equation and full answer first.\"; return;}\n    feedback.textContent=\"Compare with your answer: 24 − 9 = 15. There are 15 apples left. Check your sign, the number and what it counts.\";\n  });\n}\n</script>\n</html>\n"
+      }
+    },
+    {
+      "id": "number-line",
+      "stageId": "grade2-math-detective-v1",
+      "title": "Game 2 · Number-line Trail",
+      "order": 3,
+      "type": "interactive",
+      "actions": [
+        {
+          "id": "speech-number-line",
+          "type": "speech",
+          "text": "Find the starting number before you jump. Start at six. Three stickers are added, so take three jumps to the right. For take away, jump left. Count the jumps, not the starting spot.",
+          "audioUrl": "/lessons/grade2-math-detective-v1/number-line.mp3"
+        }
+      ],
+      "content": {
+        "type": "interactive",
+        "url": "",
+        "html": "<!doctype html>\n<html lang=\"en-CA\">\n<meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'\">\n<title>Sticker Fair math practice</title>\n<style>\n*{box-sizing:border-box}body{margin:0;background:#fff9ed;color:#183f48;font:clamp(15px,2.7vw,25px)/1.4 system-ui,sans-serif}\nmain{max-width:950px;margin:auto;padding:clamp(14px,3vw,30px)}h1{font-size:1.6em;margin:0 0 .3em;color:#175d65}p{margin:.45em 0}.story,.result{padding:.65em .8em;border-radius:14px;background:#ffe8a6}.result{background:#e3f7ec;min-height:3em;margin:.6em 0}\n.panel{padding:.55em;border:2px solid #aacfd1;border-radius:16px;background:#fff;min-height:2em;margin:.65em 0}\nbutton,input{color:inherit;font:inherit}button{padding:.3em .65em;min-width:42px;min-height:43px;border:2px solid #1d7c75;border-radius:11px;background:#dbf5ec;cursor:pointer;font-weight:700}\nbutton:hover{background:#bce9da}button:focus-visible,input:focus-visible{outline:3px solid #7545ac;outline-offset:2px}\ninput{width:100%;min-height:46px;border:2px solid #7ca8a2;border-radius:10px;padding:.35em}.controls{display:flex;flex-wrap:wrap;gap:8px;margin:.5em 0}.controls button:nth-child(2){background:#eee4ff}.controls button:nth-child(3){background:#ffedb7}\n.frame{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;max-width:520px;margin:.35em auto}\n.cell{display:grid;place-items:center;min-width:0;min-height:42px;height:clamp(42px,7vw,68px);border:2px solid #69a7a1;border-radius:8px;background:#e5f7ee;color:#127c6a;font-size:1.28em;padding:0}.cell.crossed{background:#ffded8;color:#8a2542}.cell.empty{background:#faf7f2;color:#718782}\n.line{position:relative;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:0;min-height:3.15em;align-items:end;text-align:center;padding:.28em .05em;background:#eef6ff;border-radius:12px;font-size:.9em}.line span{border-top:2px solid #236b80;padding:.2em 0}.line .spot{position:absolute;top:.05em;left:0;width:9.09%;line-height:1.3;transform:translateX(var(--jump));color:#7135a3;font-size:1.4em;transition:transform 260ms ease-out}.jumps{font-weight:800;color:#7135a3}\n.tokens{display:flex;flex-wrap:wrap;gap:.45em;justify-content:center;color:#168576}.tokens b{font-size:1.5em}.tokens s{color:#983d52}\n@media(prefers-reduced-motion:reduce){.line .spot{transition:none}}\n</style>\n<main>\n<h1 id=\"title\"></h1>\n<p id=\"story\" class=\"story\"></p>\n<p id=\"instruction\"></p>\n<div id=\"board\" class=\"panel\"></div>\n<div class=\"controls\" id=\"controls\"></div>\n<p id=\"feedback\" class=\"result\" role=\"status\" aria-live=\"polite\">Take your time. You can try again.</p>\n</main>\n<script>\nconst mode = \"number-line\";\nconst title = document.getElementById(\"title\");\nconst story = document.getElementById(\"story\");\nconst instruction = document.getElementById(\"instruction\");\nconst board = document.getElementById(\"board\");\nconst controls = document.getElementById(\"controls\");\nconst feedback = document.getElementById(\"feedback\");\nfunction button(label, click, parent = controls) {\n  const node = document.createElement(\"button\");\n  node.type = \"button\";\n  node.textContent = label;\n  node.addEventListener(\"click\", click);\n  parent.append(node);\n  return node;\n}\nfunction tenFrame(editable, removed) {\n  const frame = document.createElement(\"div\");\n  frame.className = \"frame\";\n  for (let i=0; i<10; i++) {\n    const cell = editable ? button(\"\", () => {\n      if (i >= 7) { feedback.textContent = \"That square was empty. Try a sticker.\"; return; }\n      if (removed.has(i)) removed.delete(i);\n      else if (removed.size === 2) { feedback.textContent = \"Two were given away. Check your model, or tap a crossed sticker to put it back.\"; return; }\n      else removed.add(i);\n      renderTen();\n    }, frame) : document.createElement(\"span\");\n    if (!editable) frame.append(cell);\n    cell.className = \"cell\" + (i >= 7 ? \" empty\" : removed.has(i) ? \" crossed\" : \"\");\n    cell.textContent = i >= 7 ? \"·\" : removed.has(i) ? \"✕\" : \"★\";\n    cell.setAttribute(\"aria-label\", \"Square \" + (i+1) + (i >= 7 ? \", empty\" : removed.has(i) ? \", taken away\" : \", sticker\"));\n  }\n  board.replaceChildren(frame);\n}\nconst removed = new Set();\nfunction renderTen(){ tenFrame(true, removed); feedback.textContent = removed.size + \" taken away. Look at the stickers left.\"; }\n\nfunction line(start, end, current, origin) {\n  const track = document.createElement(\"div\"); track.className=\"line\";\n  const marker = document.createElement(\"strong\"); marker.className=\"spot\"; marker.textContent=\"◆\";\n  marker.style.setProperty(\"--jump\", (origin-start)*100+\"%\");\n  marker.setAttribute(\"aria-label\",\"Marker at \"+current);\n  track.append(marker);\n  for(let i=start; i<=end; i++){const n=document.createElement(\"span\");n.textContent=i;track.append(n);}\n  board.replaceChildren(track);\n  requestAnimationFrame(()=>requestAnimationFrame(()=>marker.style.setProperty(\"--jump\",(current-start)*100+\"%\")));\n}\nfunction sameStory(choice) {\n  if(choice===\"Ten frame\"){tenFrame(false,new Set([5,6]));}\n  else if(choice===\"Number line\"){line(0,10,5,7);}\n  else {\n    const picture = document.createElement(\"div\");\n    picture.className=\"tokens\";\n    for(let i=0;i<7;i++){const token=document.createElement(i>=5?\"s\":\"b\");token.textContent=\"★\";picture.append(token);}\n    board.replaceChildren(picture);\n  }\n  feedback.textContent=choice + \": Start with 7, take away 2, and find 5 left. 7 − 2 = 5.\";\n}\nif(mode===\"ten-frame\"){\n  title.textContent=\"Ten-frame Sticker Rescue\";\n  story.textContent=\"There are 7 stickers. A friend takes 2. How many are left?\";\n  instruction.textContent=\"Tap two filled squares. Then check your model.\";\n  renderTen();\n  button(\"Check my model\",()=>feedback.textContent=removed.size===2?\"★ You showed 7 − 2 = 5. There are 5 stickers left.\":\"The story says 2 were taken. Cross out 2 filled squares.\");\n  button(\"Reset\",()=>{removed.clear();renderTen();});\n}\nif(mode===\"number-line\"){\n  title.textContent=\"Number-line Trail\";\n  story.textContent=\"Start with 6 stickers. A friend adds 3. Show what happens.\";\n  instruction.textContent=\"Make 3 jumps in the direction the story describes.\";\n  let current=6, steps=0;\n  line(0,10,current,current);\n  function jump(direction){\n    if(steps===3){feedback.textContent=\"You made three jumps. Check your trail or start again.\";return;}\n    const from=current; current+=direction; steps++; line(0,10,current,from);\n    feedback.textContent=\"Jump \"+steps+\" of 3. You landed on \"+current+\".\";\n  }\n  button(\"← Jump left\",()=>jump(-1));\n  button(\"Jump right →\",()=>jump(1));\n  button(\"Check trail\",()=>feedback.textContent=steps===3&&current===9?\"★ Three right jumps show 6 + 3 = 9. There are 9 stickers now.\":\"New stickers are added. Start at 6 and make three right jumps.\");\n  button(\"Reset\",()=>{current=6;steps=0;line(0,10,6,6);feedback.textContent=\"Start at 6. Count jumps, not your starting spot.\";});\n}\nif(mode===\"models\"){\n  title.textContent=\"One story, three models\";\n  story.textContent=\"There are 7 stickers. Take away 2. How many are left?\";\n  instruction.textContent=\"Switch models. Look for the starting number, the change, and what is left.\";\n  for(const choice of [\"Picture\",\"Ten frame\",\"Number line\"]) button(choice,()=>sameStory(choice));\n  sameStory(\"Picture\");\n}\nif(mode===\"finish\"){\n  title.textContent=\"Exit ticket\";\n  story.textContent=\"A basket has 24 apples. Nine apples are shared. How many apples are left?\";\n  instruction.textContent=\"Sketch a picture or number line on paper. Then write the equation and an answer in words.\";\n  function field(label){const wrap=document.createElement(\"label\");wrap.textContent=label;const input=document.createElement(\"input\");input.maxLength=140;wrap.append(input);board.append(wrap);return input;}\n  const equation=field(\"Number sentence\");\n  const sentence=field(\"Complete answer\");\n  button(\"See a worked answer\",()=>{\n    if(!equation.value.trim()||!sentence.value.trim()){feedback.textContent=\"Try writing your equation and full answer first.\"; return;}\n    feedback.textContent=\"Compare with your answer: 24 − 9 = 15. There are 15 apples left. Check your sign, the number and what it counts.\";\n  });\n}\n</script>\n</html>\n"
+      }
+    },
+    {
+      "id": "compare",
+      "stageId": "grade2-math-detective-v1",
+      "title": "Can “more” mean subtraction?",
+      "order": 4,
+      "type": "slide",
+      "actions": [
+        {
+          "id": "focus-compare-question",
+          "type": "laser",
+          "elementId": "compare-question",
+          "color": "#e55577"
+        },
+        {
+          "id": "speech-guess",
+          "type": "speech",
+          "text": "I saw the word more, so I think we add five and eight!",
+          "audioUrl": "/lessons/grade2-math-detective-v1/guess.mp3"
+        },
+        {
+          "id": "focus-extra-0",
+          "type": "laser",
+          "elementId": "extra-0",
+          "color": "#e55577"
+        },
+        {
+          "id": "speech-correct",
+          "type": "speech",
+          "text": "Good noticing, Mia. More is a clue. Here we are finding how far apart five and eight are. Match five pairs. Three are extra. Eight minus five equals three. Leo has three more stickers than Mia.",
+          "audioUrl": "/lessons/grade2-math-detective-v1/correct.mp3"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "compare",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "elements": [
+            {
+              "id": "compare-banner",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 118,
+              "rotate": 0,
+              "type": "shape",
+              "viewBox": [100, 100],
+              "fill": "#f0e7ff",
+              "fixedRatio": false,
+              "path": "M 0 0 L 100 0 L 100 100 L 0 100 Z"
+            },
+            {
+              "id": "compare-label",
+              "left": 42,
+              "top": 20,
+              "width": 880,
+              "height": 30,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#17696b",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:20px;color:#17696b;line-height:1.22;font-weight:700\">2  •  CHECK THE STORY</p>"
+            },
+            {
+              "id": "compare-heading",
+              "left": 42,
+              "top": 49,
+              "width": 910,
+              "height": 65,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:41px;color:#183f48;line-height:1.22;font-weight:700\">Can “more” mean subtraction?</p>"
+            },
+            {
+              "id": "compare-story",
+              "left": 54,
+              "top": 148,
+              "width": 890,
+              "height": 50,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:32px;color:#183f48;line-height:1.22;font-weight:700\">Mia has 5 stickers. Leo has 8.</p>"
+            },
+            {
+              "id": "compare-question",
+              "left": 54,
+              "top": 203,
+              "width": 890,
+              "height": 54,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:29px;color:#183f48;line-height:1.22;font-weight:700\">How many more stickers does Leo have?</p>"
+            },
+            {
+              "id": "mia",
+              "left": 54,
+              "top": 277,
+              "width": 140,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:27px;color:#183f48;line-height:1.22;font-weight:700\">Mia</p>"
+            },
+            {
+              "id": "mia-dot-0",
+              "left": 214,
+              "top": 272,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#148e7c",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#148e7c;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "mia-dot-1",
+              "left": 262,
+              "top": 272,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#148e7c",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#148e7c;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "mia-dot-2",
+              "left": 310,
+              "top": 272,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#148e7c",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#148e7c;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "mia-dot-3",
+              "left": 358,
+              "top": 272,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#148e7c",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#148e7c;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "mia-dot-4",
+              "left": 406,
+              "top": 272,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#148e7c",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#148e7c;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "leo",
+              "left": 54,
+              "top": 342,
+              "width": 140,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:27px;color:#183f48;line-height:1.22;font-weight:700\">Leo</p>"
+            },
+            {
+              "id": "leo-dot-0",
+              "left": 214,
+              "top": 338,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#148e7c",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#148e7c;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "leo-dot-1",
+              "left": 262,
+              "top": 338,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#148e7c",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#148e7c;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "leo-dot-2",
+              "left": 310,
+              "top": 338,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#148e7c",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#148e7c;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "leo-dot-3",
+              "left": 358,
+              "top": 338,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#148e7c",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#148e7c;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "leo-dot-4",
+              "left": 406,
+              "top": 338,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#148e7c",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#148e7c;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "extra-0",
+              "left": 454,
+              "top": 338,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#8a4fc8",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#8a4fc8;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "extra-1",
+              "left": 502,
+              "top": 338,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#8a4fc8",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#8a4fc8;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "extra-2",
+              "left": 550,
+              "top": 338,
+              "width": 45,
+              "height": 49,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#8a4fc8",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#8a4fc8;line-height:1.22;font-weight:700\">●</p>"
+            },
+            {
+              "id": "compare-check",
+              "left": 54,
+              "top": 438,
+              "width": 890,
+              "height": 65,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:28px;color:#183f48;line-height:1.22;font-weight:700\">Mia’s guess: “More means add.” Do you agree?</p>"
+            }
+          ],
+          "theme": {
+            "backgroundColor": "#fffcf5",
+            "themeColors": ["#188878", "#f5b64e", "#a988e2"],
+            "fontColor": "#183f48",
+            "fontName": "Arial"
+          }
+        }
+      }
+    },
+    {
+      "id": "models",
+      "stageId": "grade2-math-detective-v1",
+      "title": "Switch models · Same story, three ways",
+      "order": 5,
+      "type": "interactive",
+      "actions": [
+        {
+          "id": "speech-same-story",
+          "type": "speech",
+          "text": "A picture, a ten frame, and a number line can show the same story. Watch seven minus two in all three models. Choose the model that makes the story easiest for you to see.",
+          "audioUrl": "/lessons/grade2-math-detective-v1/same-story.mp3"
+        }
+      ],
+      "content": {
+        "type": "interactive",
+        "url": "",
+        "html": "<!doctype html>\n<html lang=\"en-CA\">\n<meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'\">\n<title>Sticker Fair math practice</title>\n<style>\n*{box-sizing:border-box}body{margin:0;background:#fff9ed;color:#183f48;font:clamp(15px,2.7vw,25px)/1.4 system-ui,sans-serif}\nmain{max-width:950px;margin:auto;padding:clamp(14px,3vw,30px)}h1{font-size:1.6em;margin:0 0 .3em;color:#175d65}p{margin:.45em 0}.story,.result{padding:.65em .8em;border-radius:14px;background:#ffe8a6}.result{background:#e3f7ec;min-height:3em;margin:.6em 0}\n.panel{padding:.55em;border:2px solid #aacfd1;border-radius:16px;background:#fff;min-height:2em;margin:.65em 0}\nbutton,input{color:inherit;font:inherit}button{padding:.3em .65em;min-width:42px;min-height:43px;border:2px solid #1d7c75;border-radius:11px;background:#dbf5ec;cursor:pointer;font-weight:700}\nbutton:hover{background:#bce9da}button:focus-visible,input:focus-visible{outline:3px solid #7545ac;outline-offset:2px}\ninput{width:100%;min-height:46px;border:2px solid #7ca8a2;border-radius:10px;padding:.35em}.controls{display:flex;flex-wrap:wrap;gap:8px;margin:.5em 0}.controls button:nth-child(2){background:#eee4ff}.controls button:nth-child(3){background:#ffedb7}\n.frame{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;max-width:520px;margin:.35em auto}\n.cell{display:grid;place-items:center;min-width:0;min-height:42px;height:clamp(42px,7vw,68px);border:2px solid #69a7a1;border-radius:8px;background:#e5f7ee;color:#127c6a;font-size:1.28em;padding:0}.cell.crossed{background:#ffded8;color:#8a2542}.cell.empty{background:#faf7f2;color:#718782}\n.line{position:relative;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:0;min-height:3.15em;align-items:end;text-align:center;padding:.28em .05em;background:#eef6ff;border-radius:12px;font-size:.9em}.line span{border-top:2px solid #236b80;padding:.2em 0}.line .spot{position:absolute;top:.05em;left:0;width:9.09%;line-height:1.3;transform:translateX(var(--jump));color:#7135a3;font-size:1.4em;transition:transform 260ms ease-out}.jumps{font-weight:800;color:#7135a3}\n.tokens{display:flex;flex-wrap:wrap;gap:.45em;justify-content:center;color:#168576}.tokens b{font-size:1.5em}.tokens s{color:#983d52}\n@media(prefers-reduced-motion:reduce){.line .spot{transition:none}}\n</style>\n<main>\n<h1 id=\"title\"></h1>\n<p id=\"story\" class=\"story\"></p>\n<p id=\"instruction\"></p>\n<div id=\"board\" class=\"panel\"></div>\n<div class=\"controls\" id=\"controls\"></div>\n<p id=\"feedback\" class=\"result\" role=\"status\" aria-live=\"polite\">Take your time. You can try again.</p>\n</main>\n<script>\nconst mode = \"models\";\nconst title = document.getElementById(\"title\");\nconst story = document.getElementById(\"story\");\nconst instruction = document.getElementById(\"instruction\");\nconst board = document.getElementById(\"board\");\nconst controls = document.getElementById(\"controls\");\nconst feedback = document.getElementById(\"feedback\");\nfunction button(label, click, parent = controls) {\n  const node = document.createElement(\"button\");\n  node.type = \"button\";\n  node.textContent = label;\n  node.addEventListener(\"click\", click);\n  parent.append(node);\n  return node;\n}\nfunction tenFrame(editable, removed) {\n  const frame = document.createElement(\"div\");\n  frame.className = \"frame\";\n  for (let i=0; i<10; i++) {\n    const cell = editable ? button(\"\", () => {\n      if (i >= 7) { feedback.textContent = \"That square was empty. Try a sticker.\"; return; }\n      if (removed.has(i)) removed.delete(i);\n      else if (removed.size === 2) { feedback.textContent = \"Two were given away. Check your model, or tap a crossed sticker to put it back.\"; return; }\n      else removed.add(i);\n      renderTen();\n    }, frame) : document.createElement(\"span\");\n    if (!editable) frame.append(cell);\n    cell.className = \"cell\" + (i >= 7 ? \" empty\" : removed.has(i) ? \" crossed\" : \"\");\n    cell.textContent = i >= 7 ? \"·\" : removed.has(i) ? \"✕\" : \"★\";\n    cell.setAttribute(\"aria-label\", \"Square \" + (i+1) + (i >= 7 ? \", empty\" : removed.has(i) ? \", taken away\" : \", sticker\"));\n  }\n  board.replaceChildren(frame);\n}\nconst removed = new Set();\nfunction renderTen(){ tenFrame(true, removed); feedback.textContent = removed.size + \" taken away. Look at the stickers left.\"; }\n\nfunction line(start, end, current, origin) {\n  const track = document.createElement(\"div\"); track.className=\"line\";\n  const marker = document.createElement(\"strong\"); marker.className=\"spot\"; marker.textContent=\"◆\";\n  marker.style.setProperty(\"--jump\", (origin-start)*100+\"%\");\n  marker.setAttribute(\"aria-label\",\"Marker at \"+current);\n  track.append(marker);\n  for(let i=start; i<=end; i++){const n=document.createElement(\"span\");n.textContent=i;track.append(n);}\n  board.replaceChildren(track);\n  requestAnimationFrame(()=>requestAnimationFrame(()=>marker.style.setProperty(\"--jump\",(current-start)*100+\"%\")));\n}\nfunction sameStory(choice) {\n  if(choice===\"Ten frame\"){tenFrame(false,new Set([5,6]));}\n  else if(choice===\"Number line\"){line(0,10,5,7);}\n  else {\n    const picture = document.createElement(\"div\");\n    picture.className=\"tokens\";\n    for(let i=0;i<7;i++){const token=document.createElement(i>=5?\"s\":\"b\");token.textContent=\"★\";picture.append(token);}\n    board.replaceChildren(picture);\n  }\n  feedback.textContent=choice + \": Start with 7, take away 2, and find 5 left. 7 − 2 = 5.\";\n}\nif(mode===\"ten-frame\"){\n  title.textContent=\"Ten-frame Sticker Rescue\";\n  story.textContent=\"There are 7 stickers. A friend takes 2. How many are left?\";\n  instruction.textContent=\"Tap two filled squares. Then check your model.\";\n  renderTen();\n  button(\"Check my model\",()=>feedback.textContent=removed.size===2?\"★ You showed 7 − 2 = 5. There are 5 stickers left.\":\"The story says 2 were taken. Cross out 2 filled squares.\");\n  button(\"Reset\",()=>{removed.clear();renderTen();});\n}\nif(mode===\"number-line\"){\n  title.textContent=\"Number-line Trail\";\n  story.textContent=\"Start with 6 stickers. A friend adds 3. Show what happens.\";\n  instruction.textContent=\"Make 3 jumps in the direction the story describes.\";\n  let current=6, steps=0;\n  line(0,10,current,current);\n  function jump(direction){\n    if(steps===3){feedback.textContent=\"You made three jumps. Check your trail or start again.\";return;}\n    const from=current; current+=direction; steps++; line(0,10,current,from);\n    feedback.textContent=\"Jump \"+steps+\" of 3. You landed on \"+current+\".\";\n  }\n  button(\"← Jump left\",()=>jump(-1));\n  button(\"Jump right →\",()=>jump(1));\n  button(\"Check trail\",()=>feedback.textContent=steps===3&&current===9?\"★ Three right jumps show 6 + 3 = 9. There are 9 stickers now.\":\"New stickers are added. Start at 6 and make three right jumps.\");\n  button(\"Reset\",()=>{current=6;steps=0;line(0,10,6,6);feedback.textContent=\"Start at 6. Count jumps, not your starting spot.\";});\n}\nif(mode===\"models\"){\n  title.textContent=\"One story, three models\";\n  story.textContent=\"There are 7 stickers. Take away 2. How many are left?\";\n  instruction.textContent=\"Switch models. Look for the starting number, the change, and what is left.\";\n  for(const choice of [\"Picture\",\"Ten frame\",\"Number line\"]) button(choice,()=>sameStory(choice));\n  sameStory(\"Picture\");\n}\nif(mode===\"finish\"){\n  title.textContent=\"Exit ticket\";\n  story.textContent=\"A basket has 24 apples. Nine apples are shared. How many apples are left?\";\n  instruction.textContent=\"Sketch a picture or number line on paper. Then write the equation and an answer in words.\";\n  function field(label){const wrap=document.createElement(\"label\");wrap.textContent=label;const input=document.createElement(\"input\");input.maxLength=140;wrap.append(input);board.append(wrap);return input;}\n  const equation=field(\"Number sentence\");\n  const sentence=field(\"Complete answer\");\n  button(\"See a worked answer\",()=>{\n    if(!equation.value.trim()||!sentence.value.trim()){feedback.textContent=\"Try writing your equation and full answer first.\"; return;}\n    feedback.textContent=\"Compare with your answer: 24 − 9 = 15. There are 15 apples left. Check your sign, the number and what it counts.\";\n  });\n}\n</script>\n</html>\n"
+      }
+    },
+    {
+      "id": "equation",
+      "stageId": "grade2-math-detective-v1",
+      "title": "Write it. Then answer it.",
+      "order": 6,
+      "type": "slide",
+      "actions": [
+        {
+          "id": "focus-equation-formula",
+          "type": "laser",
+          "elementId": "equation-formula",
+          "color": "#e55577"
+        },
+        {
+          "id": "speech-sentence",
+          "type": "speech",
+          "text": "A number sentence, or equation, uses numbers, an operation sign, and an equals sign. Seven minus two equals five. The answer in words tells what the five means. Five stickers are left.",
+          "audioUrl": "/lessons/grade2-math-detective-v1/sentence.mp3"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "equation",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "elements": [
+            {
+              "id": "equation-banner",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 118,
+              "rotate": 0,
+              "type": "shape",
+              "viewBox": [100, 100],
+              "fill": "#e5efff",
+              "fixedRatio": false,
+              "path": "M 0 0 L 100 0 L 100 100 L 0 100 Z"
+            },
+            {
+              "id": "equation-label",
+              "left": 42,
+              "top": 20,
+              "width": 880,
+              "height": 30,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#17696b",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:20px;color:#17696b;line-height:1.22;font-weight:700\">3  •  EQUATION AND COMPLETE SENTENCE</p>"
+            },
+            {
+              "id": "equation-heading",
+              "left": 42,
+              "top": 49,
+              "width": 910,
+              "height": 65,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:41px;color:#183f48;line-height:1.22;font-weight:700\">Write it. Then answer it.</p>"
+            },
+            {
+              "id": "equation-story",
+              "left": 54,
+              "top": 146,
+              "width": 900,
+              "height": 57,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:30px;color:#183f48;line-height:1.22;font-weight:700\">7 stickers. Give away 2. How many are left?</p>"
+            },
+            {
+              "id": "equation-bg",
+              "left": 50,
+              "top": 229,
+              "width": 900,
+              "height": 103,
+              "rotate": 0,
+              "type": "shape",
+              "viewBox": [100, 100],
+              "fill": "#e3f7ee",
+              "fixedRatio": false,
+              "path": "M 0 0 L 100 0 L 100 100 L 0 100 Z"
+            },
+            {
+              "id": "equation-formula",
+              "left": 76,
+              "top": 254,
+              "width": 860,
+              "height": 59,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:42px;color:#183f48;line-height:1.22;font-weight:700\">7 − 2 = 5</p>"
+            },
+            {
+              "id": "answer-bg",
+              "left": 50,
+              "top": 357,
+              "width": 900,
+              "height": 105,
+              "rotate": 0,
+              "type": "shape",
+              "viewBox": [100, 100],
+              "fill": "#f2e7ff",
+              "fixedRatio": false,
+              "path": "M 0 0 L 100 0 L 100 100 L 0 100 Z"
+            },
+            {
+              "id": "answer-words",
+              "left": 76,
+              "top": 383,
+              "width": 860,
+              "height": 58,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:37px;color:#183f48;line-height:1.22;font-weight:700\">There are 5 stickers left.</p>"
+            },
+            {
+              "id": "units",
+              "left": 54,
+              "top": 483,
+              "width": 900,
+              "height": 40,
+              "rotate": 0,
+              "type": "text",
+              "defaultFontName": "Arial",
+              "defaultColor": "#183f48",
+              "content": "<p style=\"margin:0;font-family:Arial,sans-serif;font-size:22px;color:#183f48;line-height:1.22;font-weight:700\">Read it back. Does it answer the question?</p>"
+            }
+          ],
+          "theme": {
+            "backgroundColor": "#fffcf5",
+            "themeColors": ["#188878", "#f5b64e", "#a988e2"],
+            "fontColor": "#183f48",
+            "fontName": "Arial"
+          }
+        }
+      }
+    },
+    {
+      "id": "quiz",
+      "stageId": "grade2-math-detective-v1",
+      "title": "Detective Check · Try a new story",
+      "order": 7,
+      "type": "quiz",
+      "actions": [
+        {
+          "id": "speech-quiz",
+          "type": "speech",
+          "text": "Your turn, detective. Think about the story before you calculate. Pick a model, choose the sign, and say what your answer means. Take your time.",
+          "audioUrl": "/lessons/grade2-math-detective-v1/quiz.mp3"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "operation",
+            "type": "single",
+            "question": "Rory has 14 stickers. A friend gives Rory 8 more. Which equation fits?",
+            "options": [
+              {
+                "label": "14 − 8 = 6",
+                "value": "A"
+              },
+              {
+                "label": "14 + 8 = 22",
+                "value": "B"
+              },
+              {
+                "label": "22 + 8 = 30",
+                "value": "C"
+              }
+            ],
+            "answer": ["B"],
+            "hasAnswer": true,
+            "points": 1,
+            "analysis": "The starting group grows by 8. Add 14 and 8."
+          },
+          {
+            "id": "jumps",
+            "type": "single",
+            "question": "There are 23 stickers. Seven are given away. Which number line fits?",
+            "options": [
+              {
+                "label": "Start at 23 and make 7 left jumps.",
+                "value": "A"
+              },
+              {
+                "label": "Start at 7 and make 23 right jumps.",
+                "value": "B"
+              },
+              {
+                "label": "Start at 23 and make 7 right jumps.",
+                "value": "C"
+              }
+            ],
+            "answer": ["A"],
+            "hasAnswer": true,
+            "points": 1,
+            "analysis": "Start with 23. Giving away makes the group smaller. After 7 left jumps, land on 16."
+          },
+          {
+            "id": "comparison",
+            "type": "single",
+            "question": "Ava has 18 stickers. Ben has 12. How many more does Ava have? Which full answer fits?",
+            "options": [
+              {
+                "label": "Ava has 30 stickers altogether.",
+                "value": "A"
+              },
+              {
+                "label": "Ava has 18 more stickers than Ben.",
+                "value": "B"
+              },
+              {
+                "label": "Ava has 6 more stickers than Ben.",
+                "value": "C"
+              }
+            ],
+            "answer": ["C"],
+            "hasAnswer": true,
+            "points": 1,
+            "analysis": "Match 12 stickers from each group. Six of Ava’s stickers remain unmatched. 18 − 12 = 6."
+          }
+        ]
+      }
+    },
+    {
+      "id": "finish",
+      "stageId": "grade2-math-detective-v1",
+      "title": "Exit Ticket · Write your own answer",
+      "order": 8,
+      "type": "interactive",
+      "actions": [
+        {
+          "id": "speech-recap",
+          "type": "speech",
+          "text": "You found the story, chose a model, wrote an equation, and answered the question. Try saying your steps aloud. You can use them on a new problem too!",
+          "audioUrl": "/lessons/grade2-math-detective-v1/recap.mp3"
+        }
+      ],
+      "content": {
+        "type": "interactive",
+        "url": "",
+        "html": "<!doctype html>\n<html lang=\"en-CA\">\n<meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'\">\n<title>Sticker Fair math practice</title>\n<style>\n*{box-sizing:border-box}body{margin:0;background:#fff9ed;color:#183f48;font:clamp(15px,2.7vw,25px)/1.4 system-ui,sans-serif}\nmain{max-width:950px;margin:auto;padding:clamp(14px,3vw,30px)}h1{font-size:1.6em;margin:0 0 .3em;color:#175d65}p{margin:.45em 0}.story,.result{padding:.65em .8em;border-radius:14px;background:#ffe8a6}.result{background:#e3f7ec;min-height:3em;margin:.6em 0}\n.panel{padding:.55em;border:2px solid #aacfd1;border-radius:16px;background:#fff;min-height:2em;margin:.65em 0}\nbutton,input{color:inherit;font:inherit}button{padding:.3em .65em;min-width:42px;min-height:43px;border:2px solid #1d7c75;border-radius:11px;background:#dbf5ec;cursor:pointer;font-weight:700}\nbutton:hover{background:#bce9da}button:focus-visible,input:focus-visible{outline:3px solid #7545ac;outline-offset:2px}\ninput{width:100%;min-height:46px;border:2px solid #7ca8a2;border-radius:10px;padding:.35em}.controls{display:flex;flex-wrap:wrap;gap:8px;margin:.5em 0}.controls button:nth-child(2){background:#eee4ff}.controls button:nth-child(3){background:#ffedb7}\n.frame{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;max-width:520px;margin:.35em auto}\n.cell{display:grid;place-items:center;min-width:0;min-height:42px;height:clamp(42px,7vw,68px);border:2px solid #69a7a1;border-radius:8px;background:#e5f7ee;color:#127c6a;font-size:1.28em;padding:0}.cell.crossed{background:#ffded8;color:#8a2542}.cell.empty{background:#faf7f2;color:#718782}\n.line{position:relative;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:0;min-height:3.15em;align-items:end;text-align:center;padding:.28em .05em;background:#eef6ff;border-radius:12px;font-size:.9em}.line span{border-top:2px solid #236b80;padding:.2em 0}.line .spot{position:absolute;top:.05em;left:0;width:9.09%;line-height:1.3;transform:translateX(var(--jump));color:#7135a3;font-size:1.4em;transition:transform 260ms ease-out}.jumps{font-weight:800;color:#7135a3}\n.tokens{display:flex;flex-wrap:wrap;gap:.45em;justify-content:center;color:#168576}.tokens b{font-size:1.5em}.tokens s{color:#983d52}\n@media(prefers-reduced-motion:reduce){.line .spot{transition:none}}\n</style>\n<main>\n<h1 id=\"title\"></h1>\n<p id=\"story\" class=\"story\"></p>\n<p id=\"instruction\"></p>\n<div id=\"board\" class=\"panel\"></div>\n<div class=\"controls\" id=\"controls\"></div>\n<p id=\"feedback\" class=\"result\" role=\"status\" aria-live=\"polite\">Take your time. You can try again.</p>\n</main>\n<script>\nconst mode = \"finish\";\nconst title = document.getElementById(\"title\");\nconst story = document.getElementById(\"story\");\nconst instruction = document.getElementById(\"instruction\");\nconst board = document.getElementById(\"board\");\nconst controls = document.getElementById(\"controls\");\nconst feedback = document.getElementById(\"feedback\");\nfunction button(label, click, parent = controls) {\n  const node = document.createElement(\"button\");\n  node.type = \"button\";\n  node.textContent = label;\n  node.addEventListener(\"click\", click);\n  parent.append(node);\n  return node;\n}\nfunction tenFrame(editable, removed) {\n  const frame = document.createElement(\"div\");\n  frame.className = \"frame\";\n  for (let i=0; i<10; i++) {\n    const cell = editable ? button(\"\", () => {\n      if (i >= 7) { feedback.textContent = \"That square was empty. Try a sticker.\"; return; }\n      if (removed.has(i)) removed.delete(i);\n      else if (removed.size === 2) { feedback.textContent = \"Two were given away. Check your model, or tap a crossed sticker to put it back.\"; return; }\n      else removed.add(i);\n      renderTen();\n    }, frame) : document.createElement(\"span\");\n    if (!editable) frame.append(cell);\n    cell.className = \"cell\" + (i >= 7 ? \" empty\" : removed.has(i) ? \" crossed\" : \"\");\n    cell.textContent = i >= 7 ? \"·\" : removed.has(i) ? \"✕\" : \"★\";\n    cell.setAttribute(\"aria-label\", \"Square \" + (i+1) + (i >= 7 ? \", empty\" : removed.has(i) ? \", taken away\" : \", sticker\"));\n  }\n  board.replaceChildren(frame);\n}\nconst removed = new Set();\nfunction renderTen(){ tenFrame(true, removed); feedback.textContent = removed.size + \" taken away. Look at the stickers left.\"; }\n\nfunction line(start, end, current, origin) {\n  const track = document.createElement(\"div\"); track.className=\"line\";\n  const marker = document.createElement(\"strong\"); marker.className=\"spot\"; marker.textContent=\"◆\";\n  marker.style.setProperty(\"--jump\", (origin-start)*100+\"%\");\n  marker.setAttribute(\"aria-label\",\"Marker at \"+current);\n  track.append(marker);\n  for(let i=start; i<=end; i++){const n=document.createElement(\"span\");n.textContent=i;track.append(n);}\n  board.replaceChildren(track);\n  requestAnimationFrame(()=>requestAnimationFrame(()=>marker.style.setProperty(\"--jump\",(current-start)*100+\"%\")));\n}\nfunction sameStory(choice) {\n  if(choice===\"Ten frame\"){tenFrame(false,new Set([5,6]));}\n  else if(choice===\"Number line\"){line(0,10,5,7);}\n  else {\n    const picture = document.createElement(\"div\");\n    picture.className=\"tokens\";\n    for(let i=0;i<7;i++){const token=document.createElement(i>=5?\"s\":\"b\");token.textContent=\"★\";picture.append(token);}\n    board.replaceChildren(picture);\n  }\n  feedback.textContent=choice + \": Start with 7, take away 2, and find 5 left. 7 − 2 = 5.\";\n}\nif(mode===\"ten-frame\"){\n  title.textContent=\"Ten-frame Sticker Rescue\";\n  story.textContent=\"There are 7 stickers. A friend takes 2. How many are left?\";\n  instruction.textContent=\"Tap two filled squares. Then check your model.\";\n  renderTen();\n  button(\"Check my model\",()=>feedback.textContent=removed.size===2?\"★ You showed 7 − 2 = 5. There are 5 stickers left.\":\"The story says 2 were taken. Cross out 2 filled squares.\");\n  button(\"Reset\",()=>{removed.clear();renderTen();});\n}\nif(mode===\"number-line\"){\n  title.textContent=\"Number-line Trail\";\n  story.textContent=\"Start with 6 stickers. A friend adds 3. Show what happens.\";\n  instruction.textContent=\"Make 3 jumps in the direction the story describes.\";\n  let current=6, steps=0;\n  line(0,10,current,current);\n  function jump(direction){\n    if(steps===3){feedback.textContent=\"You made three jumps. Check your trail or start again.\";return;}\n    const from=current; current+=direction; steps++; line(0,10,current,from);\n    feedback.textContent=\"Jump \"+steps+\" of 3. You landed on \"+current+\".\";\n  }\n  button(\"← Jump left\",()=>jump(-1));\n  button(\"Jump right →\",()=>jump(1));\n  button(\"Check trail\",()=>feedback.textContent=steps===3&&current===9?\"★ Three right jumps show 6 + 3 = 9. There are 9 stickers now.\":\"New stickers are added. Start at 6 and make three right jumps.\");\n  button(\"Reset\",()=>{current=6;steps=0;line(0,10,6,6);feedback.textContent=\"Start at 6. Count jumps, not your starting spot.\";});\n}\nif(mode===\"models\"){\n  title.textContent=\"One story, three models\";\n  story.textContent=\"There are 7 stickers. Take away 2. How many are left?\";\n  instruction.textContent=\"Switch models. Look for the starting number, the change, and what is left.\";\n  for(const choice of [\"Picture\",\"Ten frame\",\"Number line\"]) button(choice,()=>sameStory(choice));\n  sameStory(\"Picture\");\n}\nif(mode===\"finish\"){\n  title.textContent=\"Exit ticket\";\n  story.textContent=\"A basket has 24 apples. Nine apples are shared. How many apples are left?\";\n  instruction.textContent=\"Sketch a picture or number line on paper. Then write the equation and an answer in words.\";\n  function field(label){const wrap=document.createElement(\"label\");wrap.textContent=label;const input=document.createElement(\"input\");input.maxLength=140;wrap.append(input);board.append(wrap);return input;}\n  const equation=field(\"Number sentence\");\n  const sentence=field(\"Complete answer\");\n  button(\"See a worked answer\",()=>{\n    if(!equation.value.trim()||!sentence.value.trim()){feedback.textContent=\"Try writing your equation and full answer first.\"; return;}\n    feedback.textContent=\"Compare with your answer: 24 − 9 = 15. There are 15 apples left. Check your sign, the number and what it counts.\";\n  });\n}\n</script>\n</html>\n"
+      }
+    }
+  ],
+  "createdAt": "2026-11-26T00:00:00.000Z"
+}

@@ -14,6 +14,8 @@ These rules are the operating contract for work in this repository. Follow them 
 
 ## Decisions and documentation
 
+- Latest classroom direction (2026-11-26): use the integrated native classroom, including its existing teacher and virtual classmates, for new showcased lessons. Preserve older demos. The first Canadian Grade 2 word-problem pilot follows the teacher-provided skills, with English narration, visual models, interactive games and two-digit transfer problems. Share the prepared pilot through the existing public library in testing status. See `GRADE2_MATH_DETECTIVES.md`.
+
 - Current scope (2026-11-16): prioritize the best existing Grade-2 classroom experiment and a clear, appealing homepage with actual classroom media. Reuse simple gamification patterns; fictional classmates may make common mistakes but must receive clear teacher corrections. Good public resources may be selected later; AI preparation remains available for gaps. Defer billing and bulk library work. See `CLASSROOM_V6_AND_HOMEPAGE.md`; do not confuse technical checks with child quality approval.
 
 - Classroom quality correction (2026-11-16): the user rejected the stripped prepared-resource lesson despite functional acceptance. School Learning should default to the existing CoastalTutor virtual classroom with teacher, paced visual teaching and scripted hand-raising classmates; imported resources supply ingredients, not another weaker player. Preserve focus/mobile/static fallbacks. Do not bulk-expand or call a lesson complete based only on audio/grading tests. First compare one integrated Grade-2 sample with the stronger existing demonstration and child feedback. See `PUBLIC_LIBRARY_CLASSROOM_PLAN.md`.

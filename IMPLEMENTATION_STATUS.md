@@ -1,5 +1,10 @@
 # CoastalTutor implementation status
 
+## Canadian Grade 2 word-problem classroom
+
+- Added a nine-scene original Canadian Grade 2 practice classroom for the four teacher-provided problem-solving skills. It combines native characters and playback, recorded English narration, an animated introduction, three interactive representations, two-digit transfer questions and a written exit ticket. The checked-in prepared artifact is gated by its course-library record so students can replay it without new AI requests. See GRADE2_MATH_DETECTIVES.md.
+- Native classroom speech now falls back to the browser voice when speech is enabled and a recorded clip cannot play.
+
 This short file is the working index. **The latest user-approved decisions in chat take precedence over older design documents.** Detailed audits and architecture notes remain historical references unless this file or a later chat confirms them.
 
 ## Latest delivery — 2026-11-16 shared library and assessments
